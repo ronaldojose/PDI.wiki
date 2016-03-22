@@ -1,0 +1,1 @@
+Welcome to the PDI wiki!Bom nessa página eu vou apresentar as atividades desenvolvidas na disciplina de Processamento Digital de Imagens(PDI) ministrada pelo professor Agostinho na Universidade Federal do Rio Grande do Norte(UFRN).
